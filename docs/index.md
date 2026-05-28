@@ -1,17 +1,7 @@
 # Accueil
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Bienvenue sur ce petit wiki dédié à nos maisons connectées.
 
-## Commands
+Le but ici est de retrouver des infos, must have, et tout ce qui pourrait vous servir pour développer votre domotique maison.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
-
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+N'hésitez pas à contribuer : [https://github.com/Jeoffreybauvin/smarthome-wiki](https://github.com/Jeoffreybauvin/smarthome-wiki/)
