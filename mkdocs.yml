@@ -1,0 +1,24 @@
+site_name: Smart Home Wiki
+theme:
+  name: material
+  language: fr
+  palette:
+    scheme: slate
+    primary: blue
+  features:
+    - navigation.footer
+plugins:
+  - tags    
+extra:
+  social:
+    - icon: fontawesome/brands/github 
+      link: https://github.com/Jeoffreybauvin/smarthome-wiki
+copyright: Copyright &copy; 2026 - Made with love by Jeoffrey Bauvin
+repo_url: https://github.com/Jeoffreybauvin/smarthome-wiki
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
