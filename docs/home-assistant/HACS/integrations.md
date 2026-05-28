@@ -1,5 +1,7 @@
 ---
 title: HACS - Intégrations
+tags:
+- home-assistant
 ---
 
 ## C.A.F.E

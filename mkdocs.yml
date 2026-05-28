@@ -7,8 +7,13 @@ theme:
     primary: blue
   features:
     - navigation.footer
+    - navigation.path
+    - navigation.expand    
+    - navigation.top
+    - search.suggest
 plugins:
-  - tags    
+  - tags
+  - search
 extra:
   social:
     - icon: fontawesome/brands/github 
